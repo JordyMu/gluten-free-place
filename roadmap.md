@@ -1,3 +1,9 @@
+# Destination keywords
+
+- [x] Prepare relevant keyword topics from existing country and city material.
+- [x] Add visible nearby-dining guidance to destination pages without changing restaurant cards.
+- [x] Check country, city and non-destination pages in the running app.
+
 # Security fixes
 
 - [x] Keep account email addresses private while preserving public reviewer names and avatars.

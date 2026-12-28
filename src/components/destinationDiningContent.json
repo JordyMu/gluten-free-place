@@ -1,0 +1,960 @@
+{
+  "/italy": {
+    "name": "Italy",
+    "country": "italy",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/spain": {
+    "name": "Spain",
+    "country": "spain",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "ramen",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/france": {
+    "name": "France",
+    "country": "france",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/france": {
+    "name": "France",
+    "country": "france",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/france/paris": {
+    "name": "Paris",
+    "country": "france",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/france/lyon": {
+    "name": "Lyon",
+    "country": "france",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/france/bordeaux": {
+    "name": "Bordeaux",
+    "country": "france",
+    "kind": "city",
+    "topics": [
+      "brunch"
+    ]
+  },
+  "/gluten-free/france/marseille": {
+    "name": "Marseille",
+    "country": "france",
+    "kind": "city",
+    "topics": []
+  },
+  "/gluten-free/france/nice": {
+    "name": "Nice",
+    "country": "france",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/france/strasbourg": {
+    "name": "Strasbourg",
+    "country": "france",
+    "kind": "city",
+    "topics": []
+  },
+  "/australia": {
+    "name": "Australia",
+    "country": "australia",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "sushi",
+      "ramen",
+      "wings",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/australia/sydney": {
+    "name": "Sydney",
+    "country": "australia",
+    "kind": "city",
+    "topics": [
+      "pasta",
+      "asian",
+      "sushi",
+      "ramen",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/australia/melbourne": {
+    "name": "Melbourne",
+    "country": "australia",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "asian",
+      "sushi",
+      "wings",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/australia/brisbane": {
+    "name": "Brisbane",
+    "country": "australia",
+    "kind": "city",
+    "topics": [
+      "asian",
+      "brunch"
+    ]
+  },
+  "/gluten-free/australia/perth": {
+    "name": "Perth",
+    "country": "australia",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "brunch"
+    ]
+  },
+  "/gluten-free/united-kingdom": {
+    "name": "United Kingdom",
+    "country": "united-kingdom",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "chinese",
+      "asian",
+      "sushi",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/united-kingdom": {
+    "name": "United Kingdom",
+    "country": "united-kingdom",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "chinese",
+      "asian",
+      "sushi",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/united-kingdom/london": {
+    "name": "London",
+    "country": "united-kingdom",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "chinese",
+      "asian",
+      "sushi",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/united-kingdom/edinburgh": {
+    "name": "Edinburgh",
+    "country": "united-kingdom",
+    "kind": "city",
+    "topics": [
+      "pizza"
+    ]
+  },
+  "/gluten-free/united-kingdom/manchester": {
+    "name": "Manchester",
+    "country": "united-kingdom",
+    "kind": "city",
+    "topics": [
+      "pizza"
+    ]
+  },
+  "/gluten-free/united-kingdom/birmingham": {
+    "name": "Birmingham",
+    "country": "united-kingdom",
+    "kind": "city",
+    "topics": [
+      "pasta"
+    ]
+  },
+  "/gluten-free/canada": {
+    "name": "Canada",
+    "country": "canada",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "chinese",
+      "asian",
+      "sushi",
+      "ramen",
+      "wings",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/canada": {
+    "name": "Canada",
+    "country": "canada",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "chinese",
+      "asian",
+      "sushi",
+      "ramen",
+      "wings",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/canada/toronto": {
+    "name": "Toronto",
+    "country": "canada",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "sushi",
+      "ramen",
+      "wings",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/canada/vancouver": {
+    "name": "Vancouver",
+    "country": "canada",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "chinese",
+      "asian",
+      "sushi",
+      "wings",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/canada/montreal": {
+    "name": "Montreal",
+    "country": "canada",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "sushi",
+      "brunch"
+    ]
+  },
+  "/gluten-free/canada/calgary": {
+    "name": "Calgary",
+    "country": "canada",
+    "kind": "city",
+    "topics": [
+      "asian"
+    ]
+  },
+  "/ireland": {
+    "name": "Ireland",
+    "country": "ireland",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "sushi",
+      "wings",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/ireland/dublin": {
+    "name": "Dublin",
+    "country": "ireland",
+    "kind": "city",
+    "topics": [
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/ireland/cork": {
+    "name": "Cork",
+    "country": "ireland",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "sushi",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/ireland/galway": {
+    "name": "Galway",
+    "country": "ireland",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "wings",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/ireland/limerick": {
+    "name": "Limerick",
+    "country": "ireland",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "brunch"
+    ]
+  },
+  "/germany": {
+    "name": "Germany",
+    "country": "germany",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "chinese",
+      "asian",
+      "sushi",
+      "ramen",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/argentina/buenos-aires": {
+    "name": "Buenos Aires",
+    "country": "argentina",
+    "kind": "city",
+    "topics": []
+  },
+  "/gluten-free/germany/berlin": {
+    "name": "Berlin",
+    "country": "germany",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "sushi",
+      "ramen",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/germany/munich": {
+    "name": "Munich",
+    "country": "germany",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "brunch"
+    ]
+  },
+  "/gluten-free/germany/hamburg": {
+    "name": "Hamburg",
+    "country": "germany",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian"
+    ]
+  },
+  "/gluten-free/germany/cologne": {
+    "name": "Cologne",
+    "country": "germany",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "chinese",
+      "asian",
+      "brunch"
+    ]
+  },
+  "/new-zealand": {
+    "name": "New Zealand",
+    "country": "new-zealand",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "chinese",
+      "asian",
+      "sushi",
+      "ramen",
+      "wings",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/new-zealand/auckland": {
+    "name": "Auckland",
+    "country": "new-zealand",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "sushi",
+      "brunch"
+    ]
+  },
+  "/gluten-free/new-zealand/wellington": {
+    "name": "Wellington",
+    "country": "new-zealand",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "chinese",
+      "asian",
+      "sushi",
+      "wings",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/new-zealand/queenstown-arrowtown": {
+    "name": "Queenstown & Arrowtown",
+    "country": "new-zealand",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "ramen",
+      "brunch"
+    ]
+  },
+  "/gluten-free/new-zealand/christchurch": {
+    "name": "Christchurch",
+    "country": "new-zealand",
+    "kind": "city",
+    "topics": [
+      "pasta",
+      "asian",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/south-africa": {
+    "name": "South Africa",
+    "country": "south-africa",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "sushi"
+    ]
+  },
+  "/gluten-free/south-africa/cape-town": {
+    "name": "Cape Town",
+    "country": "south-africa",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "sushi"
+    ]
+  },
+  "/gluten-free/south-africa/johannesburg": {
+    "name": "Johannesburg",
+    "country": "south-africa",
+    "kind": "city",
+    "topics": [
+      "asian",
+      "sushi"
+    ]
+  },
+  "/gluten-free/south-africa/durban": {
+    "name": "Durban",
+    "country": "south-africa",
+    "kind": "city",
+    "topics": [
+      "pasta"
+    ]
+  },
+  "/gluten-free/south-africa/pretoria": {
+    "name": "Pretoria",
+    "country": "south-africa",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta"
+    ]
+  },
+  "/gluten-free/south-africa/cape-town/stellenbosch": {
+    "name": "Stellenbosch",
+    "country": "south-africa",
+    "kind": "city",
+    "topics": []
+  },
+  "/gluten-free/south-africa/cape-town/franschhoek": {
+    "name": "Franschhoek",
+    "country": "south-africa",
+    "kind": "city",
+    "topics": []
+  },
+  "/sweden": {
+    "name": "Sweden",
+    "country": "sweden",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "sushi",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/thailand": {
+    "name": "Thailand",
+    "country": "thailand",
+    "kind": "country",
+    "topics": [
+      "asian"
+    ]
+  },
+  "/argentina": {
+    "name": "Argentina",
+    "country": "argentina",
+    "kind": "country",
+    "topics": []
+  },
+  "/gluten-free/kenya": {
+    "name": "Kenya",
+    "country": "kenya",
+    "kind": "country",
+    "topics": [
+      "pasta",
+      "asian"
+    ]
+  },
+  "/gluten-free/kenya/nairobi": {
+    "name": "Nairobi",
+    "country": "kenya",
+    "kind": "city",
+    "topics": [
+      "pasta",
+      "asian"
+    ]
+  },
+  "/gluten-free/kenya/mombasa": {
+    "name": "Mombasa",
+    "country": "kenya",
+    "kind": "city",
+    "topics": [
+      "pasta"
+    ]
+  },
+  "/gluten-free/kenya/kisumu": {
+    "name": "Kisumu",
+    "country": "kenya",
+    "kind": "city",
+    "topics": [
+      "asian"
+    ]
+  },
+  "/gluten-free/kenya/nakuru": {
+    "name": "Nakuru",
+    "country": "kenya",
+    "kind": "city",
+    "topics": []
+  },
+  "/gluten-free/nigeria": {
+    "name": "Nigeria",
+    "country": "nigeria",
+    "kind": "country",
+    "topics": [
+      "pasta"
+    ]
+  },
+  "/gluten-free/morocco": {
+    "name": "Morocco",
+    "country": "morocco",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "sushi",
+      "brunch"
+    ]
+  },
+  "/usa": {
+    "name": "USA",
+    "country": "usa",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/japan": {
+    "name": "Japan",
+    "country": "japan",
+    "kind": "country",
+    "topics": [
+      "asian",
+      "sushi",
+      "ramen"
+    ]
+  },
+  "/gluten-free/egypt": {
+    "name": "Egypt",
+    "country": "egypt",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "chinese",
+      "asian",
+      "sushi"
+    ]
+  },
+  "/gluten-free/egypt/cairo": {
+    "name": "Cairo",
+    "country": "egypt",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "sushi"
+    ]
+  },
+  "/gluten-free/egypt/alexandria": {
+    "name": "Alexandria",
+    "country": "egypt",
+    "kind": "city",
+    "topics": []
+  },
+  "/gluten-free/egypt/giza": {
+    "name": "Giza",
+    "country": "egypt",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "sushi"
+    ]
+  },
+  "/gluten-free/egypt/sharm-el-sheikh": {
+    "name": "Sharm El Sheikh",
+    "country": "egypt",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "chinese",
+      "asian",
+      "sushi"
+    ]
+  },
+  "/gluten-free/mauritius": {
+    "name": "Mauritius",
+    "country": "mauritius",
+    "kind": "country",
+    "topics": [
+      "pizza",
+      "pasta",
+      "chinese",
+      "asian",
+      "sushi",
+      "wings",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/mauritius/grand-baie": {
+    "name": "Grand Baie",
+    "country": "mauritius",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "brunch"
+    ]
+  },
+  "/gluten-free/mauritius/port-louis": {
+    "name": "Port Louis",
+    "country": "mauritius",
+    "kind": "city",
+    "topics": [
+      "pasta",
+      "asian",
+      "wings",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/mauritius/flic-en-flac": {
+    "name": "Flic En Flac",
+    "country": "mauritius",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "sushi"
+    ]
+  },
+  "/gluten-free/mauritius/curepipe": {
+    "name": "Curepipe",
+    "country": "mauritius",
+    "kind": "city",
+    "topics": []
+  },
+  "/gluten-free/mauritius/quatre-bornes": {
+    "name": "Quatre Bornes",
+    "country": "mauritius",
+    "kind": "city",
+    "topics": []
+  },
+  "/gluten-free/mauritius/mahebourg": {
+    "name": "Mahebourg",
+    "country": "mauritius",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta"
+    ]
+  },
+  "/gluten-free/botswana": {
+    "name": "Botswana",
+    "country": "botswana",
+    "kind": "country",
+    "topics": []
+  },
+  "/gluten-free/sweden/stockholm": {
+    "name": "Stockholm",
+    "country": "sweden",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/sweden/gothenburg": {
+    "name": "Gothenburg (Göteborg)",
+    "country": "sweden",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/sweden/malmo": {
+    "name": "Malmö",
+    "country": "sweden",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "sushi",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/gluten-free/sweden/uppsala": {
+    "name": "Uppsala",
+    "country": "sweden",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "sushi"
+    ]
+  },
+  "/gluten-free/morocco/marrakesh": {
+    "name": "Marrakesh",
+    "country": "morocco",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "brunch"
+    ]
+  },
+  "/gluten-free/morocco/casablanca": {
+    "name": "Casablanca",
+    "country": "morocco",
+    "kind": "city",
+    "topics": [
+      "pasta",
+      "brunch"
+    ]
+  },
+  "/gluten-free/morocco/rabat": {
+    "name": "Rabat",
+    "country": "morocco",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "sushi",
+      "brunch"
+    ]
+  },
+  "/gluten-free/morocco/tangier": {
+    "name": "Tangier",
+    "country": "morocco",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "brunch"
+    ]
+  },
+  "/gluten-free/italy/rome": {
+    "name": "Rome",
+    "country": "italy",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta"
+    ]
+  },
+  "/gluten-free/italy/florence": {
+    "name": "Florence",
+    "country": "italy",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian"
+    ]
+  },
+  "/gluten-free/italy/milan": {
+    "name": "Milan",
+    "country": "italy",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "brunch"
+    ]
+  },
+  "/gluten-free/italy/venice": {
+    "name": "Venice",
+    "country": "italy",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/spain/barcelona": {
+    "name": "Barcelona",
+    "country": "spain",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "pasta",
+      "asian",
+      "ramen",
+      "brunch",
+      "pancakes"
+    ]
+  },
+  "/spain/madrid": {
+    "name": "Madrid",
+    "country": "spain",
+    "kind": "city",
+    "topics": [
+      "pizza",
+      "asian"
+    ]
+  },
+  "/spain/valencia": {
+    "name": "Valencia",
+    "country": "spain",
+    "kind": "city",
+    "topics": []
+  },
+  "/spain/seville": {
+    "name": "Seville",
+    "country": "spain",
+    "kind": "city",
+    "topics": []
+  }
+}
