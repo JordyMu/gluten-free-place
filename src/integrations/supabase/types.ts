@@ -24,6 +24,7 @@ export type Database = {
           restaurant_country: string
           restaurant_slug: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           hidden_by: string
@@ -53,6 +54,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -86,6 +88,7 @@ export type Database = {
           verified: boolean
           verified_at: string | null
         }
+        ComputedFields: never
         Insert: {
           approved_by?: string | null
           created_at?: string
@@ -126,6 +129,7 @@ export type Database = {
           restaurant_slug: string
           uploaded_by: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -168,6 +172,7 @@ export type Database = {
           venue_type: string
           website: string | null
         }
+        ComputedFields: never
         Insert: {
           address: string
           celiac_safe?: string
@@ -224,6 +229,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           comment: string
           created_at?: string
@@ -255,6 +261,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -280,6 +287,7 @@ export type Database = {
           restaurant_country: string | null
           restaurant_slug: string | null
         }
+        ComputedFields: never
         Relationships: []
       }
       public_profiles: {
@@ -288,12 +296,13 @@ export type Database = {
           display_name: string | null
           id: string | null
         }
+        ComputedFields: never
         Relationships: []
       }
     }
     Functions: {
       get_public_hidden_restaurants: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           created_at: string
           id: string
@@ -304,7 +313,7 @@ export type Database = {
         }[]
       }
       get_public_profiles: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           avatar_url: string
           display_name: string
