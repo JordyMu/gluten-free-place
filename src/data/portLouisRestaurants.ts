@@ -825,6 +825,188 @@ export const portLouisRestaurants: MauritiusCityRestaurant[] = [
     specialty: "Health-Focused Café",
     overview: "A health-focused eatery offering fresh, nutrient-rich meals with many naturally gluten-free options. Perfect for health-conscious celiac travelers.",
     menuHighlights: ["🥗 Buddha Bowls (GF)", "🥤 Green Smoothies", "🍳 GF Breakfast Bowls", "🥑 Fresh Wraps (GF lettuce wrap)"],
+    fullMenu: [
+      {
+        category: "Eggs bar",
+        note: "Official Péreybère menu · Prices include 15% VAT · Confirm gluten-free preparation with the restaurant",
+        items: [
+          { name: "Sunny Side Up", price: "Rs 295", description: "Two free-range eggs served with toasted artisan bread, and salad." },
+          { name: "Classic Scrambled Eggs", price: "Rs 325", description: "Creamy scrambled eggs served with artisan toast, and seasonal salad." },
+          { name: "Omelette", price: "Rs 350", description: "Fluffy three-egg omelette & cheese served with artisan toast & salad." },
+          { name: "Full English Breakfast", price: "Rs 650", description: "Two eggs, baked beans, chicken sausage, rosti, mushroom, bacon (pork), roasted tomato & toast" },
+          { name: "Truffle Scrambled Eggs", price: "Rs 475", description: "Soft scrambled eggs with truffle & parmigiano served with toast & salad" },
+          { name: "Shakshuka Scrambled Eggs", price: "Rs 595", description: "Scrambled eggs folded through a slow-cooked tomato and roasted pepper sauce, served with artisan toast, herb butter, and salad." },
+          { name: "Turkish Eggs", price: "Rs 595", description: "Perfectly poached eggs served over garlic yogurt, finished with warm chilli butter and fresh herbs, and accompanied by soft bread" },
+        ],
+      },
+      {
+        category: "Benedict Signature",
+        items: [
+          { name: "Avo Eggs Benedict", price: "Rs 550", description: "Avocado guacamole, poached eggs, toasted brioche, hollandaise." },
+          { name: "Smoky Bacon Eggs Benedict", price: "Rs 550", description: "Crispy smoked bacon (pork), poached eggs, toasted brioche, topped with silky hollandaise." },
+          { name: "Marlin & Combava Eggs Benedict", price: "Rs 595", description: "Local smoked marlin, poached eggs, and fragrant combava hollandaise on toasted brioche" },
+          { name: "Smoked Salmon Eggs Benedict", price: "Rs 795", description: "Premium smoked salmon, creamy avocado, poached eggs, toasted brioche, silky hollandaise" },
+          { name: "Crispy Chicken Eggs Benedict", price: "Rs 650", description: "Golden crispy chicken, poached eggs, and Creole-spiced hollandaise on toasted brioche." },
+          { name: "Truffle Eggs Benedict", price: "Rs 795", description: "Sautéed local mushrooms, poached eggs & silky truffle hollandaise" },
+        ],
+      },
+      {
+        category: "Artisan Toast",
+        items: [
+          { name: "Avocado Toast", price: "Rs 510", description: "Smashed avocado, poached egg, and fresh pomegranate on artisan toast, served with a seasonal salad." },
+          { name: "Smoked Marlin Toast", price: "Rs 595", description: "Local smoked marlin, whipped cream cheese, capers, and pickled onions on garlic-infused artisan toast." },
+          { name: "Pink Beetroot Toast", price: "Rs 550", description: "Roasted beetroot hummus, whipped feta, creamy avocado, and a poached egg on artisan toast, served with a fresh seasonal salad." },
+          { name: "Salmon Tartare Toast", price: "Rs 795", description: "Fresh salmon tartare with capers, lemon zest, aromatic herbs, cured egg yolk and house pickles, served on toasted artisan bread." },
+          { name: "Tuna Tartare Toast", price: "Rs 695", description: "Tuna tartare with fresh lime, local chilli, olive oil, and cured egg yolk, served on herb-infused artisan toast." },
+        ],
+      },
+      {
+        category: "Fluffy Pancakes",
+        items: [
+          { name: "Dark Chocolate Pancakes", price: "Rs 525", description: "Pancakes topped with dark chocolate sauce & almond" },
+          { name: "Blueberry Pancakes", price: "Rs 550", description: "Fluffy pancakes topped with slow-cooked blueberry & chantilly" },
+          { name: "Caramelised Banana Pancakes", price: "Rs 595", description: "Pancakes, flamed caramelised banana, house-made salted butter caramel sauce & almonds." },
+          { name: "Golden Maple Pancakes", price: "Rs 650", description: "Pancakes topped with fruits, chantilly maple syrup." },
+          { name: "Roasted Pistachio Pancakes", price: "Rs 750", description: "Pancakes with silky pistachio cream and roasted caramelised pistachios" },
+          { name: "Canadian Pancakes", price: "Rs 695", description: "Pancakes, crispy smoked bacon (pork), maple syrup, almonds." },
+          { name: "Smoked Salmon & Egg Pancakes", price: "Rs 795", description: "Pancakes, Greek yogurt, smoked salmon, poached egg, avocado & lime" },
+        ],
+      },
+      {
+        category: "Sun-Kissed Bowls",
+        items: [
+          { name: "Quinoa Bowl", price: "Rs 725", description: "Quinoa, feta, pomegranate, fresh tomato, red cabbage, onion and mango-mint vinaigrette — a burst of island freshness in every bite." },
+          { name: "Tuna Poke Bowl", price: "Rs 825", description: "Tuna, creamy avocado, mango (seasonal), red cabbage, and sesame, served over seasoned sushi rice with our house dressing." },
+          { name: "Salmon Poke Bowl", price: "Rs 895", description: "Fresh salmon, creamy avocado, mango (seasonal), red cabbage, and sesame, served over seasoned sushi rice with our house dressing." },
+          { name: "Vietnamese Beef Bo Bun", price: "Rs 795", description: "Tender beef and caramelised onions served over lemon grass-infused glass noodles with fresh herbs, pickled vegetables, and a Vietnamese-style lime and chilli dressing, finished with crushed peanuts." },
+          { name: "Pesto Pasta Salad", price: "Rs 695", description: "Al dente pasta tossed with basil pesto, sun-dried tomatoes, olives, and creamy feta." },
+          { name: "Tuna Poke Bowl — Quinoa Instead of Rice", price: "Rs 825", description: "Tuna, creamy avocado, mango (seasonal), red cabbage, and sesame, served over seasoned sushi rice with our house dressing." },
+          { name: "Salmon Poke Bowl — Quinoa Instead of Rice", price: "Rs 895", description: "Fresh salmon, creamy avocado, mango (seasonal), red cabbage, and sesame, served over seasoned sushi rice with our house dressing." },
+        ],
+      },
+      {
+        category: "Freshly-Rolled Wraps",
+        items: [
+          { name: "Protein Wrap", price: "Rs 550", description: "Grilled spiced chicken, fresh garden veggies, tomato, and garlic and herb yogurt sauce. Served with salad." },
+          { name: "Beef Wrap", price: "Rs 595", description: "Tender beef, grilled veggies, fresh greens, and caramelised onions, finished with a balsamic glaze. Served with salad." },
+          { name: "Veggie Wrap", price: "Rs 550", description: "Crispy zucchini patties, beetroot & chickpea hummus, and fresh garden veggies. Served with salad." },
+        ],
+      },
+      {
+        category: "Focaccia Sandwich Studio",
+        items: [
+          { name: "Build Your Own Focaccia", price: "Rs 550", description: "Freshly baked focaccia with your choice of filling, pesto, garden vegetables, cheddar and house-made sauce, served with a seasonal salad." },
+        ],
+      },
+      {
+        category: "Sharing Bites",
+        items: [
+          { name: "Island Guacamole", price: "Rs 295", description: "Gluten-free option available on request; confirm preparation and pricing with the restaurant. Island-style smashed avocado with fresh lime, tomato, onion, Tabasco, and olive oil, served with warm house-baked crostini." },
+          { name: "Roasted Beetroot Hummus", price: "Rs 295", description: "Gluten-free option available on request; confirm preparation and pricing with the restaurant. Silky roasted beetroot and chickpea hummus with confit garlic, tahini, and olive oil, served with rustic artisan bread." },
+          { name: "Truffle Parmesan Fries", price: "Rs 295", description: "Marked gluten-free (GF) on the restaurant menu. Crispy fries with Parmesan & our signature truffle cheesy sauce" },
+          { name: "Crispy lentils & zucchini patties", price: "Rs 350", description: "Golden zucchini and lentils fritters, creamy yogurt sauce" },
+        ],
+      },
+      {
+        category: "Sweet Corner",
+        items: [
+          { name: "Caramelised Brioche French Toast", price: "Rs 495", description: "Caramelised brioche infused with local vanilla, topped with chilled orange mascarpone cream and finished with a caramelised coffee reduction." },
+          { name: "Mauritian Mango Bowl", price: "Rs 550", description: "Marked gluten-free (GF) on the restaurant menu. A creamy Mauritian mango smoothie base topped with fruits & granola" },
+          { name: "Yogurt & Granola Bowl", price: "Rs 575", description: "Marked gluten-free (GF) on the restaurant menu. Creamy homemade yogurt served with homemade granola, seasonal fruits, roasted nuts, and a touch of honey" },
+          { name: "Island Fruit Bowl", price: "Rs 525", description: "Marked gluten-free (GF) on the restaurant menu. A selection of seasonal fresh fruits with our light house dressing" },
+          { name: "Frozen choco Banana Pop", price: "Rs 295", description: "Frozen banana dipped in rich dark chocolate and finished with a delicious crunchy touch. Ask your server about the available toppings." },
+          { name: "Ice Cream Profiteroles", price: "Rs 350", description: "Delicate choux pastries filled with your choice of ice cream, topped with warm chocolate sauce and a crunchy crumble." },
+        ],
+      },
+      {
+        category: "Kids Corner",
+        items: [
+          { name: "Eggs & Brioche Toast", price: "Rs 195" },
+          { name: "Golden French Fries", price: "Rs 195", description: "Marked gluten-free (GF) on the restaurant menu." },
+          { name: "Crispy Chicken Slices", price: "Rs 275" },
+          { name: "Chicken & Cheddar Wrap", price: "Rs 295" },
+          { name: "Scoop of Ice Cream", price: "Rs 125", description: "Ask your server for the available flavours." },
+          { name: "One Pancake with Your Choice of Sauce", price: "Rs 275", description: "Pancake with your choice of Nutella, dark chocolate or blueberry sauce." },
+        ],
+      },
+      {
+        category: "Fresh Juices",
+        items: [
+          { name: "Energy", price: "Rs 295", description: "Beetroot, apple, carrot & lemon" },
+          { name: "Immuno Booster", price: "Rs 295", description: "Orange, carrot & ginger" },
+          { name: "Detox", price: "Rs 295", description: "Apple, mint, cucumber & lemon" },
+          { name: "Tropical Vibe", price: "Rs 295", description: "Pineapple, orange & apple" },
+        ],
+      },
+      {
+        category: "Coffee & Cloud",
+        items: [
+          { name: "Espresso", price: "Rs 95" },
+          { name: "Americano", price: "Rs 100" },
+          { name: "Cappuccino", price: "Rs 145" },
+          { name: "Flat white", price: "Rs 145" },
+          { name: "Mochaccino", price: "Rs 160" },
+          { name: "Iced Coffee", price: "Rs 150" },
+          { name: "Coffee Latte", price: "Rs 170" },
+          { name: "Vanilla Affogato", price: "Rs 180" },
+        ],
+      },
+      {
+        category: "Lattes Signatures",
+        items: [
+          { name: "Iced Blue Latte", price: "Rs 325", description: "Coffee, butterfly pea, vanilla, whipped cream & milk" },
+          { name: "Iced Maple latte", price: "Rs 325", description: "Maple syrup, coffee, whipped cream & milk" },
+          { name: "Iced Cookie Cream latte", price: "Rs 350", description: "Coffee, Oreo, vanilla ice cream & milk" },
+          { name: "Iced Pistachio latte", price: "Rs 350", description: "Coffee, pistachio cream, whipped cream & milk" },
+          { name: "Chai Tea Latte", price: "Rs 225", description: "Spiced Indian tea & milk of your choice — Hot or Iced" },
+          { name: "Chocolate & Chantilly", price: "Rs 250", description: "Pure cocoa powder, caramel syrup, whipped cream & milk — Hot or Iced" },
+          { name: "Pink Latte", price: "Rs 325", description: "Coffee, Beetroot, vanilla & milk — Hot or Iced" },
+        ],
+      },
+      {
+        category: "Matcha Creations",
+        items: [
+          { name: "Blueberry Matcha", price: "Rs 350", description: "Matcha, Blueberry & milk — Iced" },
+          { name: "Lychee Cloud Matcha", price: "Rs 350", description: "Lychee juices, matcha & vanilla cold foam & milk — Iced" },
+          { name: "Mango Coconut Matcha", price: "Rs 350", description: "Matcha, Mango & Coconut milk — Iced" },
+          { name: "Matcha Lemonade", price: "Rs 275", description: "Matcha, fresh lemon & sparkling soda water — Iced" },
+          { name: "Pink Matcha", price: "Rs 350", description: "Beetroot juice, Matcha & milk — Iced" },
+          { name: "Classic Matcha", price: "Rs 275", description: "Matcha & milk — Hot or Iced" },
+        ],
+      },
+      {
+        category: "Botanical Mocktails",
+        items: [
+          { name: "Red Berries Iced Tea", price: "Rs 250" },
+          { name: "Butterfly Pea Lemonade", price: "Rs 250", description: "Butterfly pea flower infusion with fresh lemon—a magical drink that changes colour like magic." },
+          { name: "Blueberry Mojito", price: "Rs 350" },
+          { name: "Passion Mojito", price: "Rs 350" },
+          { name: "Butterfly Mojito", price: "Rs 325" },
+        ],
+      },
+      {
+        category: "Tea Garden",
+        items: [
+          { name: "Tea", price: "Rs 125", description: "Black, English breakfast, Earl grey, Green, Mint" },
+        ],
+      },
+      {
+        category: "Soda Selection",
+        items: [
+          { name: "Coca-Cola", price: "Rs 130" },
+          { name: "Coca-Cola Zero", price: "Rs 130" },
+          { name: "S.Pellegrino Limonata 33 cl", price: "Rs 160" },
+          { name: "S.Pellegrino Melograno & Arancia 33 cl", price: "Rs 160" },
+        ],
+      },
+      {
+        category: "Pure & Sparkling",
+        items: [
+          { name: "Be Eau Still Water 70cl (Plant-based bottle)", price: "Rs 100" },
+          { name: "S.Pellegrino Sparkling Water 75 cl", price: "Rs 180" },
+        ],
+      },
+    ],
     proTip: "Most of their menu is naturally GF — a rare gem for health-conscious celiacs!",
     icon: "🥗",
     featured: true,
