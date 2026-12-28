@@ -819,7 +819,7 @@ export const portLouisRestaurants: MauritiusCityRestaurant[] = [
     city: "Port Louis",
     country: "Mauritius",
     hours: "Mon–Sat: 8:00AM – 4:00PM",
-    phone: "",
+    phone: "+230 5846 0212",
     website: "",
     directionsUrl: "https://www.google.com/maps/search/Island+Babe+Healthy+Food+Mauritius",
     specialty: "Health-Focused Café",
