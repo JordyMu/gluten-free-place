@@ -16,31 +16,39 @@ export const portLouisRestaurants: MauritiusCityRestaurant[] = [
     menuHighlights: ["🍲 Creole Fish Curry (GF)", "🐙 Octopus Vindaye (GF)", "🍚 Dal & Rice (GF)", "🥘 Rougaille (GF)"],
     fullMenu: [
       {
-        category: "Menu Créole",
-        note: "One choice per person — served with rice, grains, vegetables, chutneys & dessert",
+        category: "Créole Menu",
+        note: "Rs 600 per person · One choice per person · Served with rice, lentils, hot vegetables, chutneys and dessert",
         items: [
-          { name: "Rougaille Saucisses Créoles", price: "Rs 990", description: "Traditional creole sausages in tomato base (pork)" },
-          { name: "Cari Poulet Créole", price: "Rs 990", description: "Traditional creole chicken curry" },
-          { name: "Cari Poisson & Bringels", price: "Rs 990", description: "Fish curry with aubergines" },
-          { name: "Salmi de Poulet", price: "Rs 990", description: "Chicken in local spices, red wine base" },
+          { name: "Authentic Creole Sausages in Rougaille", description: "Creole sausages in a tomato-based stew" },
+          { name: "Traditional Creole Chicken Curry" },
+          { name: "Fish Vindaye", description: "Fresh turmeric, onions and pickled lemon" },
         ],
       },
       {
-        category: "Menu Découverte",
-        note: "'Terre & Mer' — two small-portion choices per person, served with rice, grains, vegetables, chutneys & dessert",
+        category: "Discovery Menu",
+        note: "Rs 700 per person · Two choices per person · Served with rice, lentils, hot vegetables, chutneys and dessert",
         items: [
-          { name: "Rougaille Saucisses Créoles", price: "Rs 1,340", description: "Or Salmi de Poulet with local spices" },
-          { name: "Vindaye Poisson", price: "Rs 1,340", description: "Turmeric fish vindaye — or Cari Zourite (octopus) with green papaya" },
+          { name: "Creole Sausages in Rougaille", description: "Land dish choice · Or Chicken Salmi, a tangy red wine stew" },
+          { name: "Fish Vindaye", description: "Seafood dish choice · Or Octopus Curry with green papaya" },
         ],
       },
       {
-        category: "Menu Dégustation",
-        note: "Four tasting-portion flavours per person, served with rice, grains, vegetables, chutneys & dessert",
+        category: "Gourmet Menu",
+        note: "Rs 880 per person · Four tasting portions per person · Served with rice, lentils, hot vegetables, chutneys and dessert",
         items: [
-          { name: "Rougaille Saucisses Créoles", price: "Rs 1,460", description: "Tomato base with creole pork sausages" },
-          { name: "Cari Zourite", price: "Rs 1,460", description: "Octopus curry with green papaya" },
-          { name: "Vindaye Poisson", price: "Rs 1,460", description: "Turmeric, onions & preserved lemon" },
-          { name: "Salmi de Cerf", price: "Rs 1,460", description: "Venison civet, red wine base" },
+          { name: "Creole Pork Sausages in Rougaille" },
+          { name: "Octopus Curry" },
+          { name: "Fish Vindaye" },
+          { name: "Duck or Venison Salmi", description: "Venison is seasonal" },
+        ],
+      },
+      {
+        category: "Good to Know",
+        note: "The rate includes the full meal and dessert",
+        items: [
+          { name: "Children aged 3–10", description: "Half price" },
+          { name: "Drinks", description: "Not included" },
+          { name: "Meals", description: "Not spicy" },
         ],
       },
       {
