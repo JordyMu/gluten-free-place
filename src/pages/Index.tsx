@@ -547,6 +547,76 @@ const Index = () => {
         </div>
       </section>
 
+      {/* Nearby dining guide */}
+      <section aria-labelledby="nearby-dining-heading" className="deferred-section py-16 bg-white/50">
+        <div className="container mx-auto px-4">
+          <div className="max-w-3xl mx-auto text-center mb-10">
+            <h2 id="nearby-dining-heading" className="text-3xl md:text-4xl font-bold mb-4 text-gray-900">
+              How to find gluten-free restaurants near me
+            </h2>
+            <p className="text-lg text-gray-600">
+              Looking for gluten-free options near me? Start with your destination, then compare menus,
+              addresses and reviews. Confirm current ingredients and cross-contact precautions with the
+              restaurant before ordering, especially if you have celiac disease.
+            </p>
+          </div>
+          <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-6">
+            <article className="rounded-2xl border border-orange-100 bg-white p-6">
+              <h3 className="text-xl font-bold mb-3 text-gray-900">Gluten-free lunch, brunch and pancakes near me</h3>
+              <p className="text-gray-600 leading-relaxed">
+                For a gluten-free lunch near me or gluten-free brunch near me, check the listed menu and
+                opening hours before visiting. Searching for gluten-free pancakes near me? Ask whether
+                the batter is gluten-free and the griddle is shared with regular pancakes.
+              </p>
+            </article>
+            <article className="rounded-2xl border border-orange-100 bg-white p-6">
+              <h3 className="text-xl font-bold mb-3 text-gray-900">Gluten-free pizza and pasta near me</h3>
+              <p className="text-gray-600 leading-relaxed">
+                When searching for the best gluten-free pizza near me, look beyond the crust: ask about
+                preparation surfaces, baking trays and toppings. For gluten-free pasta near me, confirm
+                that the kitchen uses separate cooking water and utensils.
+              </p>
+            </article>
+            <article className="rounded-2xl border border-orange-100 bg-white p-6">
+              <h3 className="text-xl font-bold mb-3 text-gray-900">Gluten-free Chinese food and Asian food near me</h3>
+              <p className="text-gray-600 leading-relaxed">
+                Searching for gluten-free Chinese food near me or gluten-free Asian food near me?
+                Ask about soy sauce, marinades and thickeners rather than assuming a rice-based dish is
+                gluten-free. Check whether gluten-free Chinese food can be prepared with separate utensils.
+              </p>
+            </article>
+            <article className="rounded-2xl border border-orange-100 bg-white p-6">
+              <h3 className="text-xl font-bold mb-3 text-gray-900">Gluten-free sushi and ramen near me</h3>
+              <p className="text-gray-600 leading-relaxed">
+                For gluten-free sushi near me, confirm the sauces, tempura ingredients and preparation
+                area. For gluten-free ramen near me, ask about both the noodles and broth; a noodle
+                substitution alone does not confirm the whole dish is gluten-free.
+              </p>
+            </article>
+            <article className="rounded-2xl border border-orange-100 bg-white p-6">
+              <h3 className="text-xl font-bold mb-3 text-gray-900">Gluten-free dinner and wings near me</h3>
+              <p className="text-gray-600 leading-relaxed">
+                Planning a gluten-free dinner near me? Compare menu highlights and contact the restaurant
+                about your dietary needs. For gluten-free wings near me, ask about coatings, sauces and
+                whether the fryer is shared with breaded foods.
+              </p>
+            </article>
+            <article className="rounded-2xl border border-orange-100 bg-white p-6">
+              <h3 className="text-xl font-bold mb-3 text-gray-900">Choose your city before choosing your meal</h3>
+              <p className="text-gray-600 leading-relaxed mb-4">
+                Use the country or city search above to open a destination guide. Nearby results depend
+                on your location and the places covered; menus and delivery availability can change.
+              </p>
+              <div className="flex flex-wrap gap-4">
+                <Link to="/gluten-free/canada/toronto" className="font-medium text-orange-700 underline underline-offset-4 hover:text-red-700">Explore Toronto</Link>
+                <Link to="/gluten-free/canada/vancouver" className="font-medium text-orange-700 underline underline-offset-4 hover:text-red-700">Explore Vancouver</Link>
+                <Link to="/countries" className="font-medium text-orange-700 underline underline-offset-4 hover:text-red-700">Browse countries</Link>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       {/* Why We Are Different Section */}
       <section className="deferred-section py-16 bg-white">
         <div className="container mx-auto px-4">
