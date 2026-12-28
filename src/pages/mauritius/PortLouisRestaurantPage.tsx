@@ -20,6 +20,8 @@ const PortLouisRestaurantPage = () => {
       restaurant={restaurant}
       backLink="/gluten-free/mauritius/port-louis"
       backLabel="Back to Port Louis"
+      hideMenuScanner={restaurant.slug === "escale-creole"}
+      hideAiReviewSummary={restaurant.slug === "escale-creole"}
     />
   );
 };

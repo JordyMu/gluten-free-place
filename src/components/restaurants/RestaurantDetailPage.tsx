@@ -59,9 +59,17 @@ interface RestaurantDetailPageProps {
   };
   backLink: string;
   backLabel: string;
+  hideMenuScanner?: boolean;
+  hideAiReviewSummary?: boolean;
 }
 
-export const RestaurantDetailPage = ({ restaurant, backLink, backLabel }: RestaurantDetailPageProps) => {
+export const RestaurantDetailPage = ({
+  restaurant,
+  backLink,
+  backLabel,
+  hideMenuScanner = false,
+  hideAiReviewSummary = false,
+}: RestaurantDetailPageProps) => {
   const [aiSummary, setAiSummary] = useState<string>("");
   const [isLoadingSummary, setIsLoadingSummary] = useState(false);
   const hasSidebar = !!restaurant.services;
@@ -196,6 +204,8 @@ export const RestaurantDetailPage = ({ restaurant, backLink, backLabel }: Restau
   };
 
   useEffect(() => {
+    if (hideAiReviewSummary) return;
+
     const fetchAISummary = async () => {
       const { data: { session } } = await supabase.auth.getSession();
       if (!session) {
@@ -225,7 +235,7 @@ export const RestaurantDetailPage = ({ restaurant, backLink, backLabel }: Restau
     };
 
     fetchAISummary();
-  }, [restaurant.name, restaurant.city, restaurant.country]);
+  }, [restaurant.name, restaurant.city, restaurant.country, hideAiReviewSummary]);
 
   return (
     <>
@@ -683,7 +693,7 @@ export const RestaurantDetailPage = ({ restaurant, backLink, backLabel }: Restau
                 </div>
               </CardContent>
             </Card>
-          ) : (
+          ) : !hideMenuScanner ? (
             /* Menu Scanner - Coming Soon */
             <Card className="mb-8 border-l-4 border-l-indigo-500 bg-gradient-to-r from-indigo-50 to-white">
               <CardHeader>
@@ -708,9 +718,10 @@ export const RestaurantDetailPage = ({ restaurant, backLink, backLabel }: Restau
                 </div>
               </CardContent>
             </Card>
-          )}
+          ) : null}
 
           {/* AI Summary */}
+          {!hideAiReviewSummary && (
           <Card className="mb-8 border-l-4 border-l-purple-500">
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
@@ -729,6 +740,7 @@ export const RestaurantDetailPage = ({ restaurant, backLink, backLabel }: Restau
               )}
             </CardContent>
           </Card>
+          )}
 
           {/* Photo Gallery - Owner Uploaded Photos */}
           <Card className="mb-8">
