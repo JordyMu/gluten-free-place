@@ -1,6 +1,5 @@
-import { useState, useEffect } from "react";
 import { SEOHead } from "@/components/SEOHead";
-import { MapPin, Star, ArrowLeft, Phone, Clock, Globe, CheckCircle, Navigation, Shield, Camera, ChefHat, FileImage, Users, ShieldCheck, ScanLine, Croissant, Coffee, ShoppingCart } from "lucide-react";
+import { MapPin, Star, ArrowLeft, Phone, Clock, Globe, CheckCircle, Navigation, Shield, Camera, ChefHat, FileImage, Users, ShieldCheck, Croissant, Coffee, ShoppingCart } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -9,7 +8,6 @@ import { RestaurantReviews } from "@/components/reviews/RestaurantReviews";
 import { RestaurantPhotoGallery } from "./RestaurantPhotoGallery";
 import { BookOrOrderCard } from "./BookOrOrderCard";
 import { ServiceAvailability, ServicesGlance, ShareListing } from "./ServiceInfo";
-import { supabase } from "@/integrations/supabase/client";
 
 interface RestaurantDetailPageProps {
   restaurant: {
@@ -59,19 +57,13 @@ interface RestaurantDetailPageProps {
   };
   backLink: string;
   backLabel: string;
-  hideMenuScanner?: boolean;
-  hideAiReviewSummary?: boolean;
 }
 
 export const RestaurantDetailPage = ({
   restaurant,
   backLink,
   backLabel,
-  hideMenuScanner = false,
-  hideAiReviewSummary = false,
 }: RestaurantDetailPageProps) => {
-  const [aiSummary, setAiSummary] = useState<string>("");
-  const [isLoadingSummary, setIsLoadingSummary] = useState(false);
   const hasSidebar = !!restaurant.services;
 
   const getCeliacSafeBadge = () => {
@@ -202,40 +194,6 @@ export const RestaurantDetailPage = ({
       </div>
     );
   };
-
-  useEffect(() => {
-    if (hideAiReviewSummary) return;
-
-    const fetchAISummary = async () => {
-      const { data: { session } } = await supabase.auth.getSession();
-      if (!session) {
-        setAiSummary("Sign in to see an AI summary of community reviews.");
-        return;
-      }
-      setIsLoadingSummary(true);
-      try {
-        const { data, error } = await supabase.functions.invoke('generate-review-summary', {
-          body: { 
-            restaurantName: restaurant.name,
-            restaurantCity: restaurant.city,
-            restaurantCountry: restaurant.country
-          }
-        });
-        
-        if (error) throw error;
-        if (data?.summary) {
-          setAiSummary(data.summary);
-        }
-      } catch (error) {
-        console.error('Error fetching AI summary:', error);
-        setAiSummary("Unable to generate review summary at this time.");
-      } finally {
-        setIsLoadingSummary(false);
-      }
-    };
-
-    fetchAISummary();
-  }, [restaurant.name, restaurant.city, restaurant.country, hideAiReviewSummary]);
 
   return (
     <>
@@ -622,7 +580,7 @@ export const RestaurantDetailPage = ({
           )}
 
           {/* Nearby gluten-free spots */}
-          {restaurant.nearby && restaurant.nearby.length > 0 ? (
+          {restaurant.nearby && restaurant.nearby.length > 0 && (
             <Card className="mb-8 border-l-4 border-l-red-600 bg-gradient-to-r from-red-50 to-white">
               <CardHeader>
                 <CardTitle className="flex items-center gap-2">
@@ -693,53 +651,6 @@ export const RestaurantDetailPage = ({
                 </div>
               </CardContent>
             </Card>
-          ) : !hideMenuScanner ? (
-            /* Menu Scanner - Coming Soon */
-            <Card className="mb-8 border-l-4 border-l-indigo-500 bg-gradient-to-r from-indigo-50 to-white">
-              <CardHeader>
-                <CardTitle className="flex items-center gap-2">
-                  <ScanLine className="w-5 h-5 text-indigo-600" />
-                  Menu Scanner
-                  <Badge className="ml-2 bg-indigo-100 text-indigo-700 border-indigo-300">Coming Soon</Badge>
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <div className="flex items-center gap-4">
-                  <div className="bg-indigo-100 rounded-full p-4">
-                    <ScanLine className="w-8 h-8 text-indigo-600" />
-                  </div>
-                  <div>
-                    <p className="text-gray-700 font-medium">Scan any menu to identify gluten-free options instantly</p>
-                    <p className="text-gray-500 text-sm mt-1">
-                      Upload a photo of a menu and our AI will highlight safe dishes, flag potential risks,
-                      and help you order with confidence.
-                    </p>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-          ) : null}
-
-          {/* AI Summary */}
-          {!hideAiReviewSummary && (
-          <Card className="mb-8 border-l-4 border-l-purple-500">
-            <CardHeader>
-              <CardTitle className="flex items-center gap-2">
-                <span className="text-2xl">🤖</span>
-                AI Review Summary
-              </CardTitle>
-            </CardHeader>
-            <CardContent>
-              {isLoadingSummary ? (
-                <div className="animate-pulse">
-                  <div className="h-4 bg-gray-200 rounded w-3/4 mb-2"></div>
-                  <div className="h-4 bg-gray-200 rounded w-1/2"></div>
-                </div>
-              ) : (
-                <p className="text-gray-700 italic text-lg">"{aiSummary}"</p>
-              )}
-            </CardContent>
-          </Card>
           )}
 
           {/* Photo Gallery - Owner Uploaded Photos */}
