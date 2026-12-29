@@ -1807,7 +1807,7 @@ export const torontoRestaurants: Restaurant[] = [
   {
     name: "Terroni",
     slug: "terroni",
-    address: "Toronto, ON",
+    address: "57 Adelaide Street East, Toronto, ON M5C 1K6, Canada",
     city: "Toronto",
     country: "Canada",
     nearby: [
@@ -1816,9 +1816,9 @@ export const torontoRestaurants: Restaurant[] = [
       { label: "Grocery store", name: "Metro", href: "/gluten-free/canada/toronto/metro" },
     ],
     hours: "Mon–Sun: 11:30AM – 11:00PM",
-    phone: "",
+    phone: "+1 416-203-3093",
     website: "www.terroni.com",
-    directionsUrl: "https://www.google.com/maps/search/Terroni+Toronto",
+    directionsUrl: "https://www.google.com/maps/search/?api=1&query=Terroni%2057%20Adelaide%20Street%20East%2C%20Toronto%2C%20ON%20M5C%201K6%2C%20Canada",
     specialty: "Italian with GF pasta & pizza",
     overview: "Terroni is a popular Toronto Italian restaurant offering GF pasta and pizza options. Their kitchen has protocols for celiac-safe preparation.",
     menuHighlights: ["🍝 GF Pasta", "🍕 GF Pizza", "🥗 Antipasti", "🍰 GF Desserts"],
