@@ -1843,6 +1843,11 @@ export const torontoRestaurants: Restaurant[] = [
       { url: "/images/toronto/terroni-7.webp", caption: "Gnocchi al Pomodoro" },
       { url: "/images/toronto/terroni-8.webp", caption: "Truffle Pasta" },
     ],
+    services: {
+      dineIn: { available: true, note: "Dine-in seating available at the restaurant" },
+      takeaway: { available: true, note: "Takeaway / pickup orders available" },
+      delivery: { available: true, note: "Delivery available" },
+    },
     fullMenu: [
       {
         category: "Apristomaco",
